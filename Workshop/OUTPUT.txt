@@ -1,0 +1,22 @@
+TASK 1: REMOVE DUPLICATES
+Unique Catalog: [101] Data Structures (Rs. 400.0) -> [102] Java Basics (Rs. 300.0) -> [103] Python Guide (Rs. 600.0) -> [104] Database Systems (Rs. 500.0) -> [105] Computer Networks (Rs. 700.0) -> null
+
+TASK 2: RECURSIVE TITLE SEARCH
+Recursive Search Results for 'data':
+Found: [101] Data Structures (Rs. 400.0)
+Found: [104] Database Systems (Rs. 500.0)
+Total Matches Found: 2
+
+TASK 3: BROWSING HISTORY
+Removed book ID 102: true
+History (Forward): [101] Data Structures (Rs. 400.0) <-> [104] Database Systems (Rs. 500.0)
+History (Backward): [104] Database Systems (Rs. 500.0) <-> [101] Data Structures (Rs. 400.0)
+
+TASK 4: BOOK RETURN DROP-BOX
+Top of Drop-Box: [105] Computer Networks (Rs. 700.0)
+Processed Return: [105] Computer Networks (Rs. 700.0)
+Next Top of Drop-Box: [103] Python Guide (Rs. 600.0)
+
+TASK 5: RESERVATION WAITLIST
+Allocated book to: Aarav
+Current Waitlist: Priya -> Rohan
